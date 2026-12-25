@@ -7,7 +7,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1ceGra4peWPF", "1ceGra4peWP
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Audio", "Audio", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 	ProjectSection(SolutionItems) = preProject
-		..\..\REDCVT - Take on Me.mp3 = ..\..\REDCVT - Take on Me.mp3
+		..\..\36.mp3 = ..\..\36.mp3
+		..\..\37.mp3 = ..\..\37.mp3
+		..\..\38.mp3 = ..\..\38.mp3
+		..\..\39.mp3 = ..\..\39.mp3
+		..\..\40.mp3 = ..\..\40.mp3
 	EndProjectSection
 EndProject
 Global
